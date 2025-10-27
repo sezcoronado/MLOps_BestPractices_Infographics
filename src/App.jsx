@@ -262,6 +262,17 @@ function App() {
           <p className="font-semibold">Elaborado por: Sebastian Ezequiel Coronado Rivera - A01212824</p>
           <p className="text-sm">Fecha: 26 de Octubre 2025 | Institución: Tecnológico de Monterrey/MNA/Operaciones de Aprendizaje Automático</p>
           <p className="text-xs mt-2 italic">Infografía desarrollada con asistencia de Claude AI (Anthropic) para estructura y diseño visual</p>
+          <p className="text-xs mt-2">
+            <span className="font-semibold">Repositorio: </span>
+            <a 
+              href="https://github.com/sezcoronado/MLOps_BestPractices_Infographics" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-indigo-600 hover:text-indigo-800 underline"
+            >
+              github.com/sezcoronado/MLOps_BestPractices_Infographics
+            </a>
+          </p>
         </div>
       </div>
     </div>
