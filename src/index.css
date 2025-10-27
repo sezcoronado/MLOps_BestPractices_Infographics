@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-100 text-gray-900;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold;
+}
+
+a {
+  @apply text-indigo-600 hover:text-indigo-800;
+}
+
+pre {
+  @apply bg-gray-900 text-green-400 p-4 rounded-lg overflow-x-auto;
+}
